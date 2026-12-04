@@ -1,15 +1,8 @@
 {
-  "saldo": 453.19261441399067,
-  "posicoes": {
-    "ETH-USD": {
-      "entrada": 1552.64,
-      "quantidade": 0.29188518549953024,
-      "stop": 1546.42944,
-      "alvo": 1565.06112
-    }
-  },
+  "saldo": 862.2638641878723,
+  "posicoes": {},
   "ultimo_candle": {
-    "BTC-USD": 1796399400,
+    "BTC-USD": 1796424600,
     "ETH-USD": 1796399400
   }
 }
